@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "ERFAN OS 3.0",
+  "short_name": "ERFAN OS",
+  "description": "فضای شخصی فارسی عرفان؛ ابزارها، یادداشت‌ها و برنامه‌ریزی",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1018",
+  "theme_color": "#11131b",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [{"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

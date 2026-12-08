@@ -1,0 +1,8 @@
+{
+  "appId": "com.erfan.os",
+  "appName": "ERFAN OS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

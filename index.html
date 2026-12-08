@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11131b">
+  <meta name="description" content="ERFAN OS 3.0 - فضای شخصی و ابزارهای عرفان">
+  <title>ERFAN OS 3.0</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">E<span>.</span></div>
+        <div><b>ERFAN OS</b><small>PERSONAL SYSTEM · 3.0</small></div>
+      </div>
+      <div class="profile-mini">
+        <div class="avatar">E</div>
+        <div><b id="profileName">Erfan</b><small>مدیر سیستم</small></div>
+        <span class="online-dot"></span>
+      </div>
+      <nav class="nav">
+        <small class="nav-label">فضای اصلی</small>
+        <button class="nav-item active" data-page="home"><span>⌂</span> داشبورد</button>
+        <button class="nav-item" data-page="decision"><span>✦</span> تصمیم‌گیرنده ۳۰۰۰</button>
+        <button class="nav-item" data-page="lists"><span>☷</span> لیست‌های من</button>
+        <button class="nav-item" data-page="number"><span>№</span> انتخاب عدد</button>
+        <button class="nav-item" data-page="tools"><span>⚙</span> ابزارها</button>
+        <small class="nav-label">هوش و پیشرفت</small>
+        <button class="nav-item" data-page="assistant"><span>✧</span> دستیار هوشمند</button>
+        <button class="nav-item" data-page="missions"><span>⬡</span> مأموریت‌ها و امتیاز</button>
+        <button class="nav-item" data-page="about"><span>ⓘ</span> درباره سیستم</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="system-card"><span class="pulse"></span><div><b>وضعیت سیستم</b><small>همه‌چیز آماده است</small></div></div>
+        <small class="version">ERFAN OS 3.0 · LOCAL EDITION</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+        <div class="crumb"><span>ERFAN OS</span><i>/</i><b id="pageCrumb">داشبورد</b></div>
+        <div class="top-actions">
+          <div class="clock" id="clock">--:--</div><div class="date-chip" id="liveDate">امروز</div>
+          <button class="icon-btn" id="themeBtn" title="تغییر ظاهر" aria-label="تغییر ظاهر">☼</button>
+        </div>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="pulse"></span> YOUR PUBLIC CONTROL CENTER</div>
+            <h1><span id="welcomeName">خوش برگشتی، Erfan</span><br><em>به فضای خودت خوش اومدی!</em></h1>
+            <p>خوش اومدی! ابزارها، برنامه‌ها و دستیار هوشمندت همیشه در دسترس‌اند.</p>
+            <button class="primary-btn" data-go="decision">شروع یک تصمیم تازه <b>←</b></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="core">E<span>.</span></div>
+            <div class="float-chip chip-a">✦ SMART</div><div class="float-chip chip-b">2.0</div>
+            <div class="float-chip chip-c">ONLINE</div>
+          </div>
+        </div>
+        <div class="section-head"><div><small>YOUR WORKSPACE</small><h2>میانبرهای سریع</h2></div><span class="muted">همه ابزارها در یک جا</span></div>
+        <div class="quick-grid">
+          <button class="quick-card q-purple" data-go="decision"><span class="quick-icon">✦</span><b>تصمیم‌گیرنده</b><small>بذار سیستم انتخاب کنه</small><i>↗</i></button>
+          <button class="quick-card q-blue" data-go="lists"><span class="quick-icon">☷</span><b>لیست‌های من</b><small>کارها و ایده‌هایت</small><i>↗</i></button>
+          <button class="quick-card q-pink" data-go="number"><span class="quick-icon">№</span><b>انتخاب عدد</b><small>یک عدد شانسی بگیر</small><i>↗</i></button>
+          <button class="quick-card q-gold" data-go="assistant"><span class="quick-icon">✧</span><b>دستیار هوشمند</b><small>ایده، برنامه‌ریزی و راهنمایی</small><i>↗</i></button>
+        </div>
+        <div class="dashboard-bottom">
+          <div class="panel welcome-panel"><div class="panel-title"><div><small>OPEN WORKSPACE</small><h3>مرکز فرمان ERFAN</h3></div><span class="tag">PUBLIC</span></div>
+            <p>یک فضای عمومی و رایگان؛ بدون ثبت‌نام و ورود. اطلاعات این مرورگر فقط روی همین دستگاه نگهداری می‌شوند.</p>
+            <div class="stats"><div><b id="taskCount">0</b><small>کار ثبت‌شده</small></div><div><b id="xpCount">0</b><small>امتیاز تجربه</small></div><div><b id="levelCount">۱</b><small>سطح فعلی</small></div></div>
+          </div>
+          <div class="panel quote-panel"><span class="quote-mark">“</span><h3>ایده‌های بزرگ<br>از قدم‌های کوچک شروع می‌شن.</h3><small>یادآوری امروز سیستم</small></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-decision">
+        <div class="page-heading"><small>SMART CHOICE ENGINE</small><h1>تصمیم‌گیرنده <em>۳۰۰۰</em></h1><p>گزینه‌هایت را وارد کن؛ سیستم یکی را برایت انتخاب می‌کند.</p></div>
+        <div class="two-col">
+          <div class="panel"><h3>گزینه‌ها</h3><p class="muted">هر گزینه را در یک خط بنویس.</p>
+            <textarea id="decisionOptions" maxlength="5000" rows="7" placeholder="مثلاً&#10;پیتزا&#10;همبرگر&#10;ساندویچ"></textarea>
+            <button class="primary-btn full" id="decideBtn">انتخاب کن! ✦</button>
+          </div>
+          <div class="panel result-panel"><small>نتیجه انتخاب سیستم</small><div class="result-orb" id="decisionResult">؟</div><h2 id="decisionLabel">منتظر گزینه‌ها هستم...</h2><p class="muted" id="decisionHint">حداقل دو گزینه وارد کن.</p></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-lists">
+        <div class="page-heading"><small>YOUR PERSONAL NOTES</small><h1>لیست‌های <em>من</em></h1><p>کارها، خریدها و ایده‌هایت را اینجا نگه دار.</p></div>
+        <div class="panel">
+          <div class="input-row"><input id="taskInput" placeholder="یک کار یا ایده جدید بنویس..."><button class="primary-btn" id="addTask">＋ افزودن</button></div>
+          <div class="task-tools"><b>فهرست کارها</b><button class="text-btn" id="clearDone">حذف انجام‌شده‌ها</button></div>
+          <div id="taskList" class="task-list"><div class="empty-state">هنوز چیزی ثبت نکردی. اولین موردت رو اضافه کن! ✨</div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-number">
+        <div class="page-heading"><small>RANDOM NUMBER GENERATOR</small><h1>انتخاب <em>عدد</em></h1><p>بازه را مشخص کن و یک عدد تصادفی بگیر.</p></div>
+        <div class="panel number-panel">
+          <div class="range-fields"><label>از عدد<input id="minNum" type="number" value="1"></label><label>تا عدد<input id="maxNum" type="number" value="100"></label></div>
+          <div class="number-display" id="numberDisplay">۰</div>
+          <button class="primary-btn" id="generateNumber">عدد شانسی من رو پیدا کن!</button>
+          <small class="muted" id="numberMessage">یک بازه انتخاب کن و دکمه را بزن.</small>
+        </div>
+      </section>
+
+      <section class="page" id="page-tools">
+        <div class="page-heading"><small>UTILITY DECK</small><h1>جعبه <em>ابزارها</em></h1><p>چند ابزار ساده و کاربردی برای استفاده روزانه.</p></div>
+        <div class="tools-grid">
+          <div class="panel tool-card"><span class="tool-symbol">⌁</span><h3>یادداشت سریع</h3><p>متن کوتاهت را ذخیره کن.</p><textarea id="quickNote" rows="4" placeholder="اینجا بنویس..."></textarea><button class="secondary-btn" id="saveNote">ذخیره یادداشت</button><small id="noteStatus" class="muted"></small></div>
+          <div class="panel tool-card"><span class="tool-symbol">◷</span><h3>کرنومتر ساده</h3><div class="stopwatch" id="stopwatch">00:00.0</div><div class="button-row"><button class="primary-btn" id="swStart">شروع</button><button class="secondary-btn" id="swReset">ریست</button></div></div>
+          <div class="panel tool-card"><span class="tool-symbol">▦</span><h3>شمارنده</h3><div class="counter" id="counter">0</div><div class="button-row"><button class="secondary-btn" id="countMinus">−</button><button class="primary-btn" id="countPlus">＋</button><button class="secondary-btn" id="countReset">ریست</button></div></div>
+          <div class="panel tool-card"><span class="tool-symbol">☷</span><h3>متن‌ساز رمز</h3><p>یک رمز تصادفی بساز.</p><div class="password-output" id="passwordOutput">••••••••••••</div><button class="primary-btn" id="makePassword">ساخت رمز</button><button class="text-btn" id="copyPassword">کپی رمز</button></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-assistant">
+        <div class="page-heading"><small>ERFAN INTELLIGENCE · AI DESK</small><h1>دستیار <em>هوشمند</em></h1><p>هم‌فکر دیجیتالی تو برای ایده‌پردازی، برنامه‌ریزی، درس و تصمیم‌های روزمره.</p></div>
+        <div class="assistant-layout">
+          <div class="assistant-main panel">
+            <div class="assistant-top"><div class="assistant-avatar">✧</div><div><b>نُوا | NOVA</b><small><span class="pulse"></span> آماده گفت‌وگو</small></div><span class="nova-tag">SMART DESK</span></div>
+            <div class="chat-feed" id="chatFeed" aria-live="polite"><div class="chat-row bot"><div class="chat-bubble"><b>سلام عرفان! من نُوا هستم ✨</b><p>می‌تونم برای برنامه‌ریزی، ایده‌پردازی، درس‌خواندن، نوشتن متن و تصمیم‌گیری کمکت کنم. از پیشنهادهای آماده شروع کن یا هرچی خواستی بنویس.</p></div></div></div>
+            <div class="prompt-chips"><button data-prompt="برای امروز یک برنامه جذاب و قابل انجام بچین.">برنامه امروز</button><button data-prompt="برای یک پروژه جدید چند ایده خلاقانه بده.">ایده‌پردازی</button><button data-prompt="یک روش ساده برای تمرکز و درس خواندن پیشنهاد بده.">تمرکز و درس</button><button data-prompt="کمکم کن بین چند کار اولویت‌بندی کنم.">اولویت‌بندی</button></div>
+            <form class="chat-compose" id="chatForm"><textarea id="chatInput" rows="1" maxlength="2000" placeholder="پیامت رو برای نُوا بنویس..." aria-label="پیام به دستیار"></textarea><button class="send-btn" type="submit" aria-label="ارسال پیام">➤</button></form>
+            <div class="assistant-foot">گفت‌وگو در همین مرورگر ذخیره می‌شود · نسخه فعلی بدون اتصال به سرویس هوش مصنوعی آنلاین کار می‌کند.</div>
+          </div>
+          <aside class="assistant-side"><div class="panel nova-card"><div class="nova-glow">✧</div><small>YOUR DIGITAL SIDEKICK</small><h3>نُوا همیشه آماده‌ست.</h3><p>از یک سؤال کوچک تا شکستن یک پروژه بزرگ به قدم‌های ساده.</p></div><div class="panel"><h3>توانایی‌های نُوا</h3><div class="ability"><span>✦</span><div><b>برنامه‌ریز</b><small>ساخت برنامه و تقسیم کارها</small></div></div><div class="ability"><span>⌘</span><div><b>ایده‌پرداز</b><small>پیشنهاد ایده‌های تازه</small></div></div><div class="ability"><span>▤</span><div><b>یار آموزشی</b><small>توضیح ساده و مرحله‌ای</small></div></div><div class="ability"><span>◉</span><div><b>تصمیم‌یار</b><small>مرتب‌کردن گزینه‌ها</small></div></div></div><button class="secondary-btn full" id="clearChat">پاک‌کردن گفت‌وگو</button></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-missions">
+        <div class="page-heading"><small>LEVEL UP · DAILY QUESTS</small><h1>مأموریت و <em>امتیاز</em></h1><p>قدم‌های کوچیک بردار، XP بگیر و سطح خودت رو بالا ببر!</p></div>
+        <div class="xp-hero panel"><div><small>YOUR EXPERIENCE</small><h2><span id="missionXP">0</span> XP</h2><p id="levelLabel">سطح ۱ · تازه‌کار</p></div><div class="level-orb" id="levelOrb">۱</div><div class="xp-progress"><div class="xp-progress-label"><span>پیشرفت تا سطح بعد</span><b id="xpProgressText">۰ / ۱۰۰</b></div><div class="xp-track"><span id="xpProgressBar"></span></div></div></div>
+        <div class="section-head"><div><small>DAILY CHALLENGES</small><h2>مأموریت‌های امروز</h2></div><span class="muted" id="missionDate">امروز</span></div>
+        <div class="mission-grid" id="missionGrid"><div class="panel mission-card"><span>✦</span><b>یک کار به لیستت اضافه کن</b><small>جایزه: ۲۰ XP</small><button class="secondary-btn" data-mission="task">انجام شد</button></div><div class="panel mission-card"><span>✧</span><b>با نُوا گفت‌وگو کن</b><small>جایزه: ۲۰ XP</small><button class="secondary-btn" data-mission="chat">انجام شد</button></div><div class="panel mission-card"><span>◈</span><b>یک تصمیم بگیر</b><small>جایزه: ۲۰ XP</small><button class="secondary-btn" data-mission="decision">انجام شد</button></div></div>
+        <p class="muted mission-note">مأموریت‌ها هر روز تازه می‌شوند. امتیازها روی همین دستگاه ذخیره می‌شوند.</p>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-heading"><small>SYSTEM INFORMATION</small><h1>درباره <em>سیستم</em></h1><p>معرفی نسخه فعلی ERFAN OS.</p></div>
+        <div class="panel about-panel"><div class="big-logo">E<span>.</span></div><h2>ERFAN OS 3.0</h2><p>یک فضای شخصی سبک، مستقل و فارسی برای عرفان ناهید.</p><div class="about-list"><div><span>نسخه</span><b>3.0.0</b></div><div><span>نوع برنامه</span><b>وب‌اپ مستقل (PWA-ready)</b></div><div><span>دسترسی</span><b>عمومی و بدون ورود</b></div><div><span>ذخیره‌سازی</span><b>روی همین دستگاه</b></div><div><span>هزینه استفاده</span><b>رایگان</b></div></div><div class="backup-actions"><h3>پشتیبان‌گیری از اطلاعات</h3><p class="muted">برای انتقال کارها، یادداشت‌ها و امتیازها به دستگاه دیگر، از اطلاعاتت نسخه پشتیبان بگیر.</p><div class="button-row"><button class="primary-btn" id="exportData">دریافت نسخه پشتیبان</button><button class="secondary-btn" id="importData">بازیابی نسخه پشتیبان</button><input id="importFile" type="file" accept="application/json,.json" hidden></div></div><p class="muted small-note">این نسخه عمومی است و حساب کاربری نمی‌خواهد. دستیار نُوا در این نسخه پاسخ‌گوی محلی و آفلاینِ نمونه است، نه یک مدل هوش مصنوعی ابری. برای پاسخ‌گویی واقعی با مدل آنلاین، اتصال امن به API و سرور لازم است. با پاک‌کردن داده‌های مرورگر ممکن است اطلاعات ذخیره‌شده حذف شوند.</p></div>
+      </section>
+
+      <footer>ERFAN OS 3.0 <span>•</span> فضای عمومی و رایگان <span>✦</span></footer>
+    </main>
+  </div>
+  <div class="first-login" id="firstLogin" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+    <form class="login-card" id="firstLoginForm">
+      <div class="login-mark">E<span>.</span></div>
+      <small class="login-kicker">PERSONALIZE YOUR SPACE</small>
+      <h2 id="loginTitle">به ERFAN OS خوش اومدی</h2>
+      <p>برای شروع، اسمت رو وارد کن.</p>
+      <label for="userNameInput">نام شما</label>
+      <input id="userNameInput" name="name" type="text" maxlength="32" placeholder="Erfan" autocomplete="given-name" required>
+      <button class="primary-btn full" type="submit">ورود به سیستم <b>←</b></button>
+      <small class="login-note">نامت فقط روی همین دستگاه ذخیره می‌شه.</small>
+    </form>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
