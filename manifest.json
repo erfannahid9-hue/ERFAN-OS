@@ -10,5 +10,5 @@
   "theme_color": "#11131b",
   "lang": "fa",
   "dir": "rtl",
-  "icons": [{"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+  "icons": [{"src": "assets/erfan-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
 }
